@@ -1,0 +1,33 @@
+# Core Streamlit framework
+streamlit>=1.28.0
+
+# PDF processing
+PyMuPDF>=1.23.0
+
+# OCR for images
+pytesseract>=0.3.10
+Pillow>=9.5.0
+
+# AI/ML models and processing
+transformers>=4.30.0
+torch>=2.0.0
+sentence-transformers>=2.2.2
+
+# Vector storage and similarity search
+faiss-cpu>=1.7.4
+numpy>=1.24.0
+
+# Text processing
+regex>=2023.6.3
+nltk>=3.8.1
+
+# PDF generation for exports
+reportlab>=4.0.4
+
+# Additional utilities
+pandas>=2.0.0
+requests>=2.31.0
+
+# For potential dependency conflicts
+accelerate>=0.20.0
+tokenizers>=0.13.0
